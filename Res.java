@@ -1,8 +1,11 @@
 public class Res{
     public static void main(String args[]){
-        int a = 10;
-        int b = 12;
+        int i = 10;
+       
+        if(i < 15){
+            System.out.print("Condition is True");
+        }
 
-        System.out.print(--a);
+        
     }
 }
