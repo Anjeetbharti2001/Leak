@@ -3,6 +3,6 @@ public class Res{
         int a = 10;
         int b = 12;
 
-        System.out.print(a++);
+        System.out.print(--a);
     }
 }
