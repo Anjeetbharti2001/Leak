@@ -3,10 +3,10 @@ public class Res{
        int arr[] = {4,5,6,7};
 
        // add new element
-       int newArr[] = new int[arr.length + 1];
+       int newArr[] = new  int[arr.length + 1];
 
        for(int i = 0; i<arr.length; i++){
-        arr[i] = newArr[i];
+         newArr[i] = arr[i];
        }
 
       newArr[4] = 9;
