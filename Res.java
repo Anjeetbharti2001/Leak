@@ -3,6 +3,6 @@ public class Res {
       String name = "Anjeet";
       String name1 = "anjeet";
 
-      System.out.print(name.equals(name1));
+      System.out.print(name.contains("Anjeet"));
     }
 }
