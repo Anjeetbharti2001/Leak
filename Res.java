@@ -3,6 +3,6 @@ public class Res {
       String name = "Anjeet";
       String name1 = "anjeet";
 
-      System.out.print(name.contains("Anjeet"));
+      System.out.print(name.substring(0, 3));
     }
 }
