@@ -1,8 +1,9 @@
-public class Res {
-    public static void main(String args[]){
-      String name = "Anjeet";
-      String name1 = "anjeet";
+public class Res{
+  public static void main(String args[]){
+    String a = "Hello";
 
-      System.out.print(name.substring(0, 3));
-    }
+    String b = new String("Hello");
+
+    System.out.println(a == b);
+  }
 }
