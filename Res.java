@@ -1,9 +1,9 @@
 public class Res{
   public static void main(String args[]){
-    String a = "Hello";
+   String name = " Anjeet";
 
-    String b = new String("Hello");
-
-    System.out.println(a == b);
+   for(int i = 0; i<name.length(); i++){
+    System.out.println(name.charAt(i));
+   }
   }
 }
