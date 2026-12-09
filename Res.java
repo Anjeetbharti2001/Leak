@@ -1,18 +1,27 @@
 public class Res{
   public static void main(String args[]){
-    int arr[] = {4,5,6};
+    int arr[] = {5,6,2,6};
 
-    int arr1[] = new int[arr.length + 1];
+      int size= 4;
 
-    for(int i = 0; i<arr.length; i++){
-      arr1[i] = arr[i];
+    int deleteIndex = 0;
+
+
+    System.out.println("Before Delete:- ");
+
+  
+    for(int i = 0; i<size; i++){
+      System.out.println(arr[i] + " ");
     }
-
-    arr1[3] = 7;
-
-    for(int i= 0; i<arr1.length; i++){
-      System.out.print(arr1[i] + " ");
+    //Delete operation 
+    for(int i = deleteIndex; i< size-1; i++){
+      arr[i] = arr[i + 1];
     }
-    System.out.println();
+    size--;
+    System.out.println("After Delete: " );
+
+    for(int i = 0; i < size; i++){
+      System.out.println(arr[i]);
+    }
   }
 }
