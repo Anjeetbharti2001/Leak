@@ -2,18 +2,27 @@ public class Res{
   public static void main(String args[]){
     int arr[] = { 5,6,7,4};
 
-    // Add New Element of arrays
-    int arr1[] = new int[arr.length+ 1];
+    int size = 4;
 
-    for(int i = 0; i<arr.length; i++){
-      arr1[i] = arr[i];
+    int index = 0;
+
+    System.out.print("Before Delete:-");
+
+    for(int i = 0; i< size; i++){
+      System.out.print(arr[i] + " ");
     }
 
-    arr1[4] = 5;
+    //delete operation
 
-    for(int i = 0; i<arr1.length; i++){
-      System.out.print(arr1[i] + " ");
+    for(int i = index; i<size-1; i++){
+      arr[i] = arr[i + 1];
     }
-    System.out.println();
+
+    size--;
+
+    System.out.print("after Delete:-");
+    for(int i = 0; i<size; i++){
+      System.out.print(arr[i] + " ");
+    }
   }
 }
