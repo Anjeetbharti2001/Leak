@@ -1,24 +1,26 @@
-public class Res {
+public class Res{
     public static void main(String args[]){
-    int arr[] = { 3, 5,6,7};
+        
+        int arr[] = {5,7,2,3,6};
 
+        int size = 5;
 
-    System.out.print("Without update print arrays element :- ");
-    for(int i = 0; i<arr.length; i++){
-        System.out.print(arr[i] + " ");
-    }
-     // add new arrays element 
-     int arr1[] = new int[arr.length + 1];
+        int delete = 0;
+       System.out.print("no detele print : -");
+        for(int i = 0; i<size; i++){
+            System.out.print(arr[i] + " ");
+        }
+    
+        // Delete operation
+        for(int i = delete; i<size -1; i++){
+            arr[i] = arr[i + 1];
 
-     arr1[4] = 8;
+        }
+        size--;
+        System.out.print(", Delete then print element : - ");
+        for(int i = 0; i<size; i++ ){
+            System.out.print(arr[i] + " ");
+        }
 
-     for(int i = 0; i<arr.length; i++){
-        arr1[i]   =  arr[i] ;
-     }
-
-     System.out.print(", updated print arrays element :-");
-      for(int i = 0; i<arr1.length; i++){
-        System.out.print(arr1[i] + " ");
-      }
     }
 }
