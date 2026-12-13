@@ -16,7 +16,7 @@ public class Res {
         arr1[i]   =  arr[i] ;
      }
 
-     System.out.print(", updated print arrays element :-")
+     System.out.print(", updated print arrays element :-");
       for(int i = 0; i<arr1.length; i++){
         System.out.print(arr1[i] + " ");
       }
