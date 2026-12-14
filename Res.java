@@ -8,7 +8,9 @@ public class Res{
         list.add(20);
         list.add(30);
         list.add(40);
-
+        
+        // Update value
+        list.set(1,40);
         System.out.println(list);
     }
 }
