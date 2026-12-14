@@ -9,11 +9,9 @@ public class Res{
         list.add(30);
         list.add(40);
         
-        // Update value
-        // list.set(1,40);
-
-        //delete (remove)
-        list.remove(2);
-        System.out.println(list);
+        
+        for(int i = 0; i<list.size(); i++){
+            System.out.print(list.get(i) + " ");
+        }
     }
 }
