@@ -10,7 +10,10 @@ public class Res{
         list.add(40);
         
         // Update value
-        list.set(1,40);
+        // list.set(1,40);
+
+        //delete (remove)
+        list.remove(2);
         System.out.println(list);
     }
 }
