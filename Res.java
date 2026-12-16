@@ -1,12 +1,19 @@
+import java.util.*;
 public class Res{
     public static void main(String args[]){
-        int arr[] = { 4,5,6,7,62,9,7,3};
-        int sum = 0;
+      // Create a new stack 
+      Stack<Integer> s = new Stack<>();
 
-        for(int i = 0; i<arr.length; i++){
-           sum += arr[i];
-          
-        }
-         System.out.print("Total sum of element :- " + sum);
+      // push element onto the stack
+      s.push(1);
+      s.push(2);
+      s.push(3);
+      s.push(4);
+      s.push(5);
+
+      //Pop element from the stack
+      while(!s.isEmpty()){
+        System.out.print(s.pop() + " ");
+      }
     }
 }
