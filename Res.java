@@ -2,16 +2,10 @@ import java.util.*;
 
 public class Res{
     public static void main(String args[]){
-        LinkedList<Integer> list = new LinkedList<>();
+        int arr[] = { 7, 4, 6, 7,6,7, 6,8,4,1,2};
+        Arrays.sort(arr);
 
-        list.add(10);
-        list.add(20);
-        list.add(30);
-        list.add(40);
-        
-        
-        for(int i = 0; i<list.size(); i++){
-            System.out.print(list.get(i) + " ");
-        }
+        System.out.println(Arrays.toString(arr));
+
     }
 }
