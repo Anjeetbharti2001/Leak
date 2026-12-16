@@ -1,19 +1,14 @@
 import java.util.*;
 public class Res{
     public static void main(String args[]){
-      // Create a new stack 
-      Stack<Integer> s = new Stack<>();
+        Stack<Integer> stack = new Stack<>();
+       
+        // 1. push 
+        stack.push(10);
+        stack.push(20);
+        stack.push(30);
 
-      // push element onto the stack
-      s.push(1);
-      s.push(2);
-      s.push(3);
-      s.push(4);
-      s.push(5);
-
-      //Pop element from the stack
-      while(!s.isEmpty()){
-        System.out.print(s.pop() + " ");
-      }
+        System.out.print(stack);
+        
     }
 }
