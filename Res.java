@@ -8,7 +8,12 @@ public class Res{
         stack.push(20);
         stack.push(30);
 
-        System.out.print(stack);
-        
+        // System.out.print(stack);
+
+        // 2. pop
+        stack.pop();
+        System.out.println(stack);
+
+
     }
 }
