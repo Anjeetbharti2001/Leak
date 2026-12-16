@@ -11,9 +11,10 @@ public class Res{
         // System.out.print(stack);
 
         // 2. pop
-        stack.pop();
-        System.out.println(stack);
+        // stack.pop();
+        // System.out.println(stack);
 
-
+       // 3.peek
+       System.out.println(stack.peek());
     }
 }
