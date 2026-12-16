@@ -15,6 +15,9 @@ public class Res{
         // System.out.println(stack);
 
        // 3.peek
-       System.out.println(stack.peek());
+    //    System.out.println(stack.peek());
+
+    //4. isEmpty
+    System.out.println(stack.isEmpty());
     }
 }
