@@ -1,11 +1,19 @@
-import java.util.*;
-
 public class Res{
     public static void main(String args[]){
-        int arr[] = { 7, 4, 6, 7,6,7, 6,8,4,1,2};
-        Arrays.sort(arr);
+        int arr[] = { 3,5,1,4,5,6,1,5,6};
 
-        System.out.println(Arrays.toString(arr));
+        int key = 4;
+        boolean found = false;
 
+        for(int i = 0; i<arr.length; i++){
+            if(arr[i] == key){
+                System.out.println("Element found at index : - " + i);
+                found = true;
+                break;
+            }
+        }
+        if(!found){
+            System.out.print("Element not found");
+        }
     }
 }
