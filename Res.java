@@ -8,7 +8,7 @@ public class Res{
             for(int j = 0; j<2; j++){
                 System.out.print(arr[0][1] + " ");
             }
-            System.out.println();
+            System.out.println(arr.length);
         }
     }
 }
