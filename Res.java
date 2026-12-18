@@ -1,26 +1,13 @@
-import java.util.*;
 public class Res{
     public static void main(String args[]){
-        Stack<Integer> stack = new Stack<>();
-       
-        // 1. push 
-        stack.push(10);
-        stack.push(20);
-        stack.push(30);
-
-        // System.out.print(stack);
-
-        // 2. pop
-        // stack.pop();
-        // System.out.println(stack);
-
-       // 3.peek
-    //    System.out.println(stack.peek());
-
-    //4. isEmpty
-    // System.out.println(stack.isEmpty());
-
-    // 5. size 
-    System.out.println(stack.size());
+        int arr[][] = {
+            {5,3,4,5},{5,2,5},{1,3,4,1}
+        };
+        for(int i = 0; i< 3; i++){
+            for(int j = 0; j< 3; j++){
+                System.out.print(arr[i][j] + " ");
+            }
+            System.out.println();
+        }
     }
 }
