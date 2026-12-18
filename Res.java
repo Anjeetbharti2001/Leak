@@ -1,14 +1,18 @@
 public class Res{
     public static void main(String args[]){
-        int arr[][] = {{10,20},
-                       {30,40}
-                    };
+        int arr[] = {3,5,3,6};
 
-        for(int i = 0; i<2; i++){
-            for(int j = 0; j<2; j++){
-                System.out.print(arr[0][1] + " ");
-            }
-            System.out.println(arr.length);
+        int arr1[] = new int[arr.length +  1];
+
+        arr1[4] = 9;
+
+        for(int i = 0; i<arr.length; i++){
+            arr1[i] = arr[i];
         }
+      
+        for(int i = 0; i<arr1.length; i++){
+            System.out.print(arr1[i] + " ");
+        }
+
     }
 }
