@@ -1,23 +1,15 @@
 import java.util.*;
+
 public class Res{
     public static void main(String args[]){
-        LinkedList<String> list = new LinkedList<>();
+        Queue<String> queue = new ArrayDeque<>();
 
-        // Adding elements
-        list.add("B");
-        list.addFirst("A");
-        list.addLast("C");
-        list.add(1,"X");
+        // add element to the back of the queue
+        queue.offer("Customer 1");
+        queue.offer("customer 2");
+        queue.offer("customer 3");
 
-        //Accessing Elements
-        System.out.println("First:" + list.getFirst());//A
-        System.out.println("Index 2: " + list.get(2));//B
-
-        // Removing Elements
-        list.removeFirst();
-        list.remove("X");
-
-        System.out.print(list);//output: [B,C]
-
+        // View the front element without removing it (customer 1)
+        System.out.println("Next up : " + queue.peek());
     }
 }
