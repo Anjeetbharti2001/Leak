@@ -1,18 +1,18 @@
+import java.util.*;
 public class Res{
     public static void main(String args[]){
-        int arr[] = {3,5,3,6};
+        Stack<Integer> s = new Stack<>();
 
-        int arr1[] = new int[arr.length +  1];
+        //Push element onto the stack
+        s.push(1);
+        s.push(2);
+        s.push(3);
+        s.push(4);
 
-        arr1[4] = 9;
-
-        for(int i = 0; i<arr.length; i++){
-            arr1[i] = arr[i];
+        // Pop element from the stack
+        
+        while(!s.isEmpty()){
+            System.out.print(s.pop() + " ");
         }
-      
-        for(int i = 0; i<arr1.length; i++){
-            System.out.print(arr1[i] + " ");
-        }
-
     }
 }
