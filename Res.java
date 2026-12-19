@@ -14,7 +14,10 @@ public class Res{
 
 
       // Remove and return the front element ("Customer 1")
-        System.out.println("Serving: " + queue.poll());
+        // System.out.println("Serving: " + queue.poll());
+
+         // Remaining queue: [Customer 2, Customer 3]
+        System.out.println("Remaining: " + queue);
 
      }
 }
