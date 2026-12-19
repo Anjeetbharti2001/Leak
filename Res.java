@@ -1,18 +1,17 @@
 import java.util.*;
 public class Res{
     public static void main(String args[]){
-        Stack<Integer> s = new Stack<>();
+        LinkedList<String> list = new LinkedList<>();
 
-        //Push element onto the stack
-        s.push(1);
-        s.push(2);
-        s.push(3);
-        s.push(4);
+        // Adding elements
+        list.add("B");
+        list.addFirst("A");
+        list.addLast("C");
+        list.add(1,"X");
 
-        // Pop element from the stack
-        
-        while(!s.isEmpty()){
-            System.out.print(s.pop() + " ");
-        }
+        //Accessing Elements
+        System.out.println("First:" + list.getFirst());//A
+        System.out.println("Index 2: " + list.get(2));//B
+
     }
 }
