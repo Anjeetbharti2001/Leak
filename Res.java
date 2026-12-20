@@ -1,11 +1,12 @@
 public class Res{
   public static void main(String args[]){
-    boolean isRaining = false;
+    boolean admitCard = true;
+    boolean idCard = true;
 
-    if(!isRaining){
-      System.out.println("Go outside");
+    if(admitCard && idCard){
+      System.out.println("You can Enter The exam Halll");
     }else{
-      System.out.println("Stay at home");
+      System.out.println("You can not allowed");
     }
   }
 }
