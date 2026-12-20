@@ -1,12 +1,10 @@
 public class Res{
   public static void main(String args[]){
-    boolean admitCard = true;
-    boolean idCard = true;
+    int a = 10;
 
-    if(admitCard && idCard){
-      System.out.println("You can Enter The exam Halll");
-    }else{
-      System.out.println("You can not allowed");
+    if(a < 5 && ++a > 10){
+      System.out.println("True");
     }
+    System.out.println(a);
   }
 }
