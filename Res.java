@@ -1,12 +1,12 @@
 public class Res{
   public static void main(String args[]){
-    int age = 22;
-    int marks = 70;
+    int marks = 45;
+    int attendance = 80;
 
-    if(age > 18 && marks >= 60){
-      System.out.println("You are eligible");
+    if(marks >= 60 || attendance >= 75 ){
+      System.out.println("Condition satisfied");
     }else{
-      System.out.println("You are not eligible");
+      System.out.println("Condition not satisfied");
     }
   }
 }
