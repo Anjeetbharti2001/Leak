@@ -1,12 +1,11 @@
 public class Res{
   public static void main(String args[]){
-    int marks = 45;
-    int attendance = 80;
+    boolean isRaining = false;
 
-    if(marks >= 60 || attendance >= 75 ){
-      System.out.println("Condition satisfied");
+    if(!isRaining){
+      System.out.println("Go outside");
     }else{
-      System.out.println("Condition not satisfied");
+      System.out.println("Stay at home");
     }
   }
 }
