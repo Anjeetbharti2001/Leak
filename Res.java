@@ -1,10 +1,7 @@
 public class Res{
   public static void main(String args[]){
-    int a = 10;
+    int arr[] = {4,5,6,7};
 
-    if(a < 5 && ++a > 10){
-      System.out.println("True");
-    }
-    System.out.println(a);
+    System.out.print(arr.length);
   }
 }
