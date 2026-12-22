@@ -9,7 +9,10 @@ public class Res{
     
     // System.out.print(a > b);// flase
 
-    System.out.print(a < b);// true
+    // System.out.print(a < b);// true
+
+    System.out.print(a >= b);// false
+  
 
     
   }
