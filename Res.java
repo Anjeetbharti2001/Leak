@@ -3,7 +3,9 @@ public class Res{
     int a = 19;
     int b = 39;
 
-    System.out.print(a == b);// false
+    // System.out.print(a == b);// false
+
+    System.out.print(a != b);// true
     
   }
 }
