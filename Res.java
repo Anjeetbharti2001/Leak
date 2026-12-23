@@ -3,8 +3,8 @@ public class Res{
    int age = 22;
 
   //  System.out.println(age >= && age <= 60);
-   System.out.println(age >= 18 && age <= 60);
-        // System.out.println(age < 18 || age > 60);
+  //  System.out.println(age >= 18 && age <= 60);
+        System.out.println(age < 18 || age > 60);
         // System.out.println(!(age >= 18));
   }
 }
