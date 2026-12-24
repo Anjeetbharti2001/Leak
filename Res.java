@@ -1,10 +1,8 @@
 public class Res{
   public static void main(String args[]){
-   int age = 22;
+    int age = 22;
+    String result = ( age >= 18) ? "Eligible" : "Not Eligible";
 
-  //  System.out.println(age >= && age <= 60);
-  //  System.out.println(age >= 18 && age <= 60);
-        System.out.println(age < 18 || age > 60);
-        // System.out.println(!(age >= 18));
+    System.out.println(result);
   }
 }
