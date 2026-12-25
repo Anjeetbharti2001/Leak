@@ -12,7 +12,7 @@ public class Res{
        arr1[4] = 7;
 
       for(int i = 0; i<arr1.length; i++){
-        arr1[i] = arr[i];
+        arr[i] = arr1[i];
       }
       //new element add
      
