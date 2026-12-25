@@ -5,9 +5,20 @@ public class Res{
 
     // update value of element 
 
-       arr1[4] = 9;
-    for(int i = 0; i<arr1.length; i++){
-      System.out.print(arr1[i] + " ");
+      //  arr1[4] = 9;
+
+      int arr[] = new int[arr1.length + 1];
+
+       arr1[4] = 7;
+
+      for(int i = 0; i<arr1.length; i++){
+        arr1[i] = arr[i];
+      }
+      //new element add
+     
+
+    for(int i = 0; i<arr.length; i++){
+      System.out.print(arr[i] + " ");
     }
   }
 }
