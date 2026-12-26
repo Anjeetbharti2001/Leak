@@ -1,9 +1,12 @@
 public class Res{
   public static void main(String args[]){
-    int a = 10;
-    if(a < 5 && ++a > 10){
-      System.out.println("True");
+    boolean admitCard = true;
+    boolean idCard = true;
+
+    if(admitCard && idCard){
+      System.out.println("You can enter the exam hall");
+    }else{
+      System.out.println("Enter not allowed");
     }
-    System.out.println(a);
   }
 }
